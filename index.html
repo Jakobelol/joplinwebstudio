@@ -14,8 +14,12 @@
 <meta property="og:description" content="We rebuild a local business's outdated website as one clear page that works on a phone. Free demo first. $149, live within 5 days of payment.">
 <meta property="og:url" content="https://joplinwebstudio.com/">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d0d0c'/%3E%3Crect x='10.5' y='5.5' width='11' height='21' rx='3' fill='none' stroke='%23f6f5f1' stroke-width='2'/%3E%3Crect x='13' y='17.5' width='6' height='4' rx='2' fill='%23d9572b'/%3E%3C/svg%3E">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://joplinwebstudio.com/brand/social-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/svg+xml" href="/brand/icon.svg">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <script>
 /* Mark that scripts run, and play the loading moment on a first visit only. */
 (function(){var c='js';try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!localStorage.getItem('jws-seen')){c+=' intro';localStorage.setItem('jws-seen','1')}}catch(e){}document.documentElement.className=c})();
@@ -110,9 +114,10 @@ a:hover>.ul::after,a:focus-visible>.ul::after,a.ul:hover::after,a.ul:focus-visib
 .hdr.is-solid{background:var(--bg);border-bottom-color:var(--line)}
 .hdr.is-hidden{transform:translateY(-102%)}
 .hdr-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem;min-height:3.75rem;width:min(100% - 2*var(--pad),84rem);margin-inline:auto}
-.brand{position:relative;z-index:2;display:inline-flex;align-items:center;gap:.55rem;min-height:3rem;font-size:1.125rem;letter-spacing:-.035em;text-decoration:none;white-space:nowrap}
+.brand{position:relative;z-index:2;display:inline-flex;align-items:center;gap:.55rem;min-height:3rem;font-size:1.3rem;letter-spacing:-.035em;text-decoration:none;white-space:nowrap}
 .brand svg{width:1.5rem;height:1.5rem;flex:none}
 .brand b{font-weight:var(--heavy)}
+.po{display:inline-block;box-sizing:border-box;width:.47em;height:.66em;border:.108em solid currentColor;border-radius:.15em;margin:0 .045em 0 .05em;position:relative}.po:after{content:"";position:absolute;left:20%;right:20%;bottom:13%;height:.1em;border-radius:.1em;background:#d9572b}
 .brand span{font-weight:var(--light)}
 .nav ul{display:flex;flex-wrap:wrap}
 .nav li a{display:inline-flex;align-items:center;min-height:3rem;padding:0 .9rem;font-size:1rem;text-decoration:none}
@@ -452,8 +457,7 @@ html:not(.js) .acc-icon{display:none}
 <header class="hdr">
   <div class="hdr-in">
     <a class="brand" href="#top" aria-label="Joplin Web Studio, back to top">
-      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="9.5" y="3.5" width="13" height="25" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="12.5" y="18" width="7" height="4.5" rx="2.25" fill="#d9572b"/></svg>
-      <span><b>joplin</b> web studio</span>
+      <span><b>j<i class="po"></i>plin</b> web studio</span>
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">

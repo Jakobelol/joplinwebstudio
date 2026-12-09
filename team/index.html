@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Team sign-in | Joplin Web Studio</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314202b'/%3E%3Cpath d='M36 14v25a10 10 0 0 1-20 0' fill='none' stroke='%23f6f1e7' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='47' cy='46' r='5' fill='%23d9572b'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/brand/icon.svg">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <style>
-:root{--paper:#f6f1e7;--ink:#14202b;--ink-2:#44525f;--line:#d9cfbd;--card:#fffdf8;--ember:#d9572b;--ember-dark:#b8431c;--blue:#2c4a8a;
+:root{--paper:#f6f5f1;--ink:#0d0d0c;--ink-2:#44525f;--line:#d9cfbd;--card:#fffdf8;--ember:#d9572b;--ember-dark:#b8431c;--blue:#2c4a8a;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
@@ -15,12 +16,13 @@ body{margin:0;min-height:100vh;display:grid;grid-template-rows:auto 1fr auto;bac
 a{color:inherit}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
 .top{padding:22px 24px}
-.mark{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--paper);font-family:var(--serif);font-size:1.2rem;font-weight:600}
-.mark svg{width:34px;height:34px}
+.mark{display:inline-block;text-decoration:none;color:var(--paper);font-family:var(--sans);font-size:1.35rem;font-weight:300;letter-spacing:-.035em;line-height:1}
+.mark b{font-weight:800}
+.po{display:inline-block;box-sizing:border-box;width:.47em;height:.66em;border:.108em solid currentColor;border-radius:.15em;margin:0 .045em 0 .05em;position:relative}.po:after{content:"";position:absolute;left:20%;right:20%;bottom:13%;height:.1em;border-radius:.1em;background:#d9572b}
 main{display:grid;place-items:center;padding:16px 20px 40px}
 .card{width:100%;max-width:440px;background:var(--card);border-radius:22px;padding:34px 30px;box-shadow:0 30px 60px -30px #000}
 .kicker{font-size:.8rem;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:var(--ember-dark)}
-h1{font-family:var(--serif);font-weight:600;font-size:2.1rem;line-height:1.1;letter-spacing:-.015em;margin:10px 0 10px}
+h1{font-family:var(--sans);font-weight:800;font-size:2.1rem;line-height:1.1;letter-spacing:-.015em;margin:10px 0 10px}
 p{margin:0;color:var(--ink-2)}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:22px;border-radius:999px;border:0;background:var(--ember);color:#fff;font:650 1.02rem var(--sans);text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--ember-dark)}
@@ -38,10 +40,7 @@ input:focus{border-color:var(--blue);outline:0;box-shadow:0 0 0 3px rgba(44,74,1
 </head>
 <body>
 <div class="top">
-  <a class="mark" href="../">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#f6f1e7"/><path d="M36 14v25a10 10 0 0 1-20 0" fill="none" stroke="#14202b" stroke-width="7" stroke-linecap="round"/><circle cx="47" cy="46" r="5" fill="#d9572b"/></svg>
-    Joplin Web Studio
-  </a>
+  <a class="mark" href="../"><span><b>j<i class="po"></i>plin</b> web studio</span></a>
 </div>
 
 <main>
